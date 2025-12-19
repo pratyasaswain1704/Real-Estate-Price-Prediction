@@ -47,7 +47,7 @@ NumPy, Pandas – data cleaning and preprocessing
 
 Scikit-learn – model training, GridSearchCV, evaluation
 
-Matplotlib / Seaborn – data visualization (if applicable)
+Matplotlib / Seaborn – data visualization 
 
 Results & Applications
 
